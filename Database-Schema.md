@@ -6,6 +6,6 @@
 | email           | String(255)  | Not Null          |
 | name            | String(50)   | Not Null          |
 | password        | String       | Not Null          |
-|                 |              |                   |
+| createdAt       | Date         | Not Null          |
 |                 |              |                   |
 |                 |              |                   |
