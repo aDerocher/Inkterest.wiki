@@ -7,7 +7,7 @@ Inkterest is a clone of [Pinterest](https://www.pinterest.com/), designed to be 
 ## [Feature List]()
 A comprehensive list of features Inkterest currently has to offer. As well as bonus feature(s) to implement in the near future. 
 
-## [Database Schema]()
+## [Database Schema](https://github.com/aDerocher/Inkterest/wiki/Database-Schema)
 A breakdown of the database tables and data relationships. 
 
 ## [User Stories]()
