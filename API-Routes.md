@@ -1,8 +1,16 @@
 # API Documentation
 
 ## `/` (Home page)
-Coming soon
+* /login
+* /signup
 
-## `/Coming-soon` 
-Coming soon
 
+## `/users` 
+* /users/:id
+## `/boards` 
+* /users/:id/boards
+* /users/:id/boards/:id
+
+## `/pins` 
+* /pins
+* /pins/:id
