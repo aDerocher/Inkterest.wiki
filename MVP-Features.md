@@ -16,12 +16,17 @@
 * As an unregistered user, user must log in to view ANY user profile pages.
 
 ## 3. Ink(pins)
+* Logged in users can post ink, which includes uploading images and an optional description.
+* Logged in users can delete their respective images.
+* All logged in users can view images.
 
 ## 4. Canvas(boards)
-Coming soon. 
+* Logged in users can create canvases to partition a desired group of ink.
+* Logged in users can edit or delete their respective canvases, as well as delete ink within a given canvas.
 
 ## 5. Followers
-Coming soon. 
+* Logged in users can view their followers.
+* Logged in users can follow and unfollow other users. 
 
 
 # Bonus
