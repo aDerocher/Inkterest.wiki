@@ -26,16 +26,18 @@
 
 ## 5. Followers
 * Logged in users can view their followers.
-* Logged in users can follow and unfollow other users. 
+* Logged in users can view who they are following.
+* Logged in users can follow and unfollow other users.
 
 
 # Bonus
 
 ## a. Notifications
 * Logged in users have a togglable option to turn on notifications for new ink by followed users. 
+- * When a user creates a new ink, it should send a notification to their followers?
 
 ## b. Private-boards
-* Logged in users have a togglable option to privatize their canvas. 
+* Logged in users have a togglable option to privatize their canvas on creation (or on edit). 
 
 ## c. Likes
 * Logged in users can like and unlike a canvas and/or ink. 
