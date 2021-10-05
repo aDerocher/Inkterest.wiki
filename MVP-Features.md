@@ -1,15 +1,23 @@
 # MVP List
 
 ## 1. User Authentication (Sing Up, Login, Logout, Demo)
-Coming soon.
+* Users can able to sign up, Login, and Logout.
+* Users can further test site accessibility/functionality by trying a single-click Demo Login.
+* Users cannot access or use certain features without logging in(e.g. posting an image).
+* Upon Login, users are directed to their profile page, displaying discover feed.
+* Unregistered users are directed to the splash page.
 
 ## 2. Profile
-Coming soon.
+* Logged in users can edit their profile(e.g. first name, last name, etc...)
+* Logged in users can navigate to their canvas and ink page.
+* Logged in users can create new canvases and add/remove ink from owned canvases.
+* Logged in users can create new ink and remove them.
+* When not on users own profile, logged in users can follow other users from their profile page. 
+* As an unregistered user, user must log in to view ANY user profile pages.
 
-## 3. Pins
-Coming soon.
+## 3. Ink(pins)
 
-## 4. Boards
+## 4. Canvas(boards)
 Coming soon. 
 
 ## 5. Followers
