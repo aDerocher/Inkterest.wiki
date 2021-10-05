@@ -1,3 +1,4 @@
+## Users
 | Column Name     | Data Type    | Details           |
 |-----------------|--------------|-------------------|
 | ID              | Int          | Not Null, Primary |
@@ -7,19 +8,19 @@
 | name            | String(50)   | Not Null          |
 | password        | String       | Not Null          |
 | created_at      | Date         | Not Null          |
-|                 |              |                   |
-|                 |              |                   |
 
 
+
+## Followers
 | Column Name     | Data Type    | Details                         |
 |-----------------|--------------|---------------------------------|
 | ID              | Int          | Not Null, Primary               |
-| follower        | Int          | Not Null, (fk:references Users) |
-| followed_user   | Int          | Not Null, (fk:references Users) |
+| follower        | Int          | Not Null, (FK:references Users.id) |
+| followed_user   | Int          | Not Null, (FK:references Users.id) |
 | created_at      | Date         | Not Null                        |
-|                 |              |                                 |
 
 
+## Pins
 | Column Name     | Data Type    | Details                         |
 |-----------------|--------------|---------------------------------|
 | Id              | Int          | Not Null, Primary               |
@@ -32,6 +33,7 @@
 | updated_at      | Date         | Not Null                        |
 
 
+## Boards
 | Column Name     | Data Type    | Details                         |
 |-----------------|--------------|---------------------------------|
 | Id              | Int          | Not Null, Primary               |
