@@ -15,9 +15,13 @@ Coming soon.
 ## 5. Followers
 Coming soon. 
 
+
 # Bonus
 
-## a. Bonus ONE
+## a. Notifications
 
 
-## b. Bonus TWO
+## b. Private-boards
+
+
+## c. Likes
