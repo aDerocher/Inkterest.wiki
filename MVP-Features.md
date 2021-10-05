@@ -32,9 +32,11 @@
 # Bonus
 
 ## a. Notifications
-
+* Logged in users have a togglable option to turn on notifications for new ink by followed users. 
 
 ## b. Private-boards
-
+* Logged in users have a togglable option to privatize their canvas. 
 
 ## c. Likes
+* Logged in users can like and unlike a canvas and/or ink. 
+
