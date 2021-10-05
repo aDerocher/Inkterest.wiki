@@ -19,6 +19,3 @@ A breakdown of all routes for the frontend.
 ## [API Routes](https://github.com/aDerocher/Inkterest/wiki/API-Routes)
 A breakdown of all API routes for the backend.
 
-Bonus: notifications
-Bonus: private boards
-Bonus: likes
