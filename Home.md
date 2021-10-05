@@ -1,12 +1,23 @@
-Welcome to the Inkterest wiki!
-This is what our app will be:
+# Welcome to the Inkterest wiki! 
 
-### MVP:
-* Profile
-* Discover feed on home page
-* Boards and Pins
-* Follows
+Live site coming soon!
 
+Inkterest is a clone of [Pinterest](https://www.pinterest.com/), designed to be an image sharing and social media service to allow for the sharing & discovery of tattoo images, and on a smaller scale, GIFs from all over the world. 
+
+## [Feature List]()
+A comprehensive list of features Inkterest currently has to offer. As well as bonus feature(s) to implement in the near future. 
+
+## [Schema]()
+A breakdown of the database tables and data relationships. 
+
+## [User Stories]()
+A detailed deconstruction of desired features from the vantage point of the end-user.
+
+## [Frontend Routes]()
+A breakdown of all routes for the frontend. 
+
+## [API Routes]()
+A breakdown of all API routes for the backend.
 
 Bonus: notifications
 Bonus: private boards
