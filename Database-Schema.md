@@ -29,6 +29,9 @@
 | title           | string(100)  | Not Null,                       |
 | subtitle        | string(500)  |                                 |
 | destination_link| string(2000) |                                 |
+| categoty_1      | Int          | (fk:references categories)      |
+| category_2      | Int          | (fk:references categories)      |
+| category_3      | Int          | (fk:references categories)      |
 | created_at      | Date         | Not Null                        |
 | updated_at      | Date         | Not Null                        |
 
@@ -53,3 +56,22 @@
 | pin_id          | Int          | Not Null, (fk:references Pins)   |
 | created_at      | Date         | Not Null                         |
 | updated_at      | Date         | Not Null                         |
+
+## Categories
+| Column Name      | Data Type    | Details                          |
+|------------------|--------------|----------------------------------|
+| Id               | Int          | Not Null, Primary                |
+| category         | string(100)  | Not Null                         |
+///////////////////////////////////////////////////////////////////////
+              ::: static values in the category table :::
+portrait
+lettering
+geometric
+minimalist
+traditional_jap
+traditional_amer
+tribal
+dotwork
+lineword
+watercolor
+illustrative
