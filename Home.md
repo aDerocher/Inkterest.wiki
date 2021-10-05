@@ -10,7 +10,7 @@ A comprehensive list of features Inkterest currently has to offer. As well as bo
 ## [Database Schema](https://github.com/aDerocher/Inkterest/wiki/Database-Schema)
 A breakdown of the database tables and data relationships. 
 
-## [User Stories]()
+## [User Stories](https://github.com/aDerocher/Inkterest/wiki/User-Stories)
 A detailed deconstruction of desired features from the vantage point of the end-user.
 
 ## [Frontend Routes]()
