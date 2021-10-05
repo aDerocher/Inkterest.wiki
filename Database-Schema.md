@@ -65,6 +65,7 @@
 
 
 | ::: static values in the category table :::|
+|------------------|
 | portrait |
 | lettering |
 | geometric |
