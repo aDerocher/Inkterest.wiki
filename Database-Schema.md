@@ -62,16 +62,17 @@
 |------------------|--------------|----------------------------------|
 | Id               | Int          | Not Null, Primary                |
 | category         | string(100)  | Not Null                         |
-///////////////////////////////////////////////////////////////////////
-              ::: static values in the category table :::
-portrait
-lettering
-geometric
-minimalist
-traditional_jap
-traditional_amer
-tribal
-dotwork
-lineword
-watercolor
-illustrative
+
+
+| ::: static values in the category table :::|
+| portrait |
+| lettering |
+| geometric |
+| minimalist |
+| traditional_jap |
+| traditional_amer |
+| tribal |
+| dotwork |
+| lineword |
+| watercolor |
+| illustrative |
