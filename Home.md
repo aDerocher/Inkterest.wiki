@@ -13,7 +13,7 @@ A breakdown of the database tables and data relationships.
 ## [User Stories](https://github.com/aDerocher/Inkterest/wiki/User-Stories)
 A detailed deconstruction of desired features from the vantage point of the end-user.
 
-## [Frontend Routes]()
+## [Frontend Routes](https://github.com/aDerocher/Inkterest/wiki/Frontend-Routes)
 A breakdown of all routes for the frontend. 
 
 ## [API Routes](https://github.com/aDerocher/Inkterest/wiki/API-Routes)
