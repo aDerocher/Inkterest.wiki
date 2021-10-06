@@ -62,6 +62,7 @@ Viewing Inks
       * So that when I realize I shouldn't have publicly shown something, I can easily remove it.
 
 
+
 # Canvases
 * As a logged in user, I want to be able to create new Canvases
   * When I'm on the /users/:id page:
@@ -71,25 +72,43 @@ Viewing Inks
 Viewing Canvases
 * As a logged in user, I want to be able to navigate through my or other peoples compilations of Inks.
   * When I'm on the '/users/:id' page:
-    * I can view lots of Inks (relevant to my interests, Bonus dependencies)
-      * So that I can get inspired and discover new tattoo ideas
+    * I can view canvases that the user has created
+      * So that I can get inspired and discover new groups of tattoo ideas
 
-* As a logged in user, I want to be able to view a specific Inks (Bonus: and its Likes and Comments).
-  * When I'm on the /inks/:id page:
-    * I can view the content of the Ink (Bonus: and its Likes and Comments).
-      * So that I can discover and be inspired by the tattoos of my friends, (Bonus: and add my own thoughts and memes in the ink comments)
+* As a logged in user, I want to be able to view the inks on a canvas
+  * When I'm on the /users/:canvas_id/
+    * I can view the content of the Canvas (Bonus: and its Likes and Comments).
+      * So that I can see all the inks that are there...
 
-### ======= Leah - for MVP do we need to be able to edit Inks? ==========
-* As a logged in user, I want to be able to edit my Inks by clicking an Edit button associated with the Ink anywhere that Ink appears.
-  * When I'm on the /, /inks/:id, or /users/:id/inks pages:
-    * I can click "Edit" to make permanent changes to Inks I have posted.
-      * So that I can fix any Inks I don't like.
 
-* As a logged in user, I want to be able to delete my Inks by clicking a Delete button associated with the Ink anywhere that Ink appears.
-  * When I'm on the /, /inks/:id, or /users/:id/inks pages:
-    * I can click "Delete" to permanently delete a Ink I have posted.
-      * So that when I realize I shouldn't have publicly shown something, I can easily remove it.
+* As a logged in user, I want to be able to edit my Canvases by clicking an Edit button associated with the Canvas anywhere that Canvas appears.
+  * When I'm on the /users/:canvas_id, or /users/:id pages:
+    * I can click "Edit" to make permanent changes to the canvas I have posted.
+      * So that I can fix any attributes of the canvas I don't like
+
+* As a logged in user, I want to be able to delete my Canvases by clicking an Delete button associated with the Canvas anywhere that Canvas appears.
+  * When I'm on the /users/:canvas_id, or /users/:id pages:
+    * I can click "Delete" to permanently delete a Canvas I have posted.
+      * So that when I realize my canvas is bad, I can get rid of it.
 
 
 ## Followers
-Coming soon.
+* As a logged in user, I want to be able to view the users I follow
+  * When I'm on the /users/:id page:
+      * I can click the following button
+          * So that I can see a list of all the users I follow
+
+* As a logged in user, I want to be able to view the users who follow me
+  * When I'm on the /users/:id page:
+      * I can click the followers button
+          * So that I can see a list of all the users who are following me
+
+* As a logged in user, I want to be able to follow other users
+  * When I'm on the /users/:id page:
+      * I can click the follow button
+          * So that I can more easily see new pins and canvases from that user.
+
+* As a logged in user, I want to be able to view the users who follow other users
+  * When I'm on the /users/:id page of another user:
+      * I can click the followers/following buttons
+          * So that I can see a list of all the users they are following/are followed by
