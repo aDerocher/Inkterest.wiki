@@ -1,4 +1,4 @@
-# User Auth
+# Users/User Auth
 ***
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
@@ -44,6 +44,8 @@
         * So that I can easily log out to keep my information secure.
 
 # Inks
+***
+### Create new Inks
 * As a logged in user, I want to be able to post new Inks
   * When I'm on the /users/:id page:
       * I can write and submit a new Inks
@@ -76,6 +78,7 @@
 
 
 # Canvases
+***
 ### Canvas Creation
 * As a logged in user, I want to be able to create new Canvases
   * When I'm on the /users/:id page:
@@ -108,6 +111,7 @@
 
 
 # Followers
+***
 ### View Users that I Follow
 * As a logged in user, I want to be able to view the users I follow
   * When I'm on the /users/:id page:
