@@ -60,7 +60,6 @@ Viewing Inks
     * I can view the content of the Ink (Bonus: and its Likes and Comments).
       * So that I can discover and be inspired by the tattoos of my friends, (Bonus: and add my own thoughts and memes in the ink comments)
 
-### ======= Leah - for MVP do we need to be able to edit Inks? ==========
 * As a logged in user, I want to be able to edit my Inks by clicking an Edit button associated with the Ink anywhere that Ink appears.
   * When I'm on the /, /inks/:id, or /users/:id/inks pages:
     * I can click "Edit" to make permanent changes to Inks I have posted.
