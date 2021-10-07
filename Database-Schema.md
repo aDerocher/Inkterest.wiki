@@ -5,7 +5,8 @@
 | username        | String(16)   | Not Null          |
 | profile-picture | String(2000) | Not Null          |
 | email           | String(255)  | Not Null          |
-| name            | String(50)   | Not Null          |
+| firstname       | String(50)   | Not Null          |
+| lastname        | String(50)   | Not Null          |
 | password        | String(24)   | Not Null          |
 | created_at      | Date         | Not Null          |
 
