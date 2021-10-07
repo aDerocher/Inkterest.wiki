@@ -12,16 +12,16 @@
 
 
 
-## Followers
+## Follows (Helper Table)
 | Column Name     | Data Type    | Details                         |
 |-----------------|--------------|---------------------------------|
 | ID              | Int          | Not Null, Primary               |
 | follower        | Int          | Not Null, (FK:references Users.id) |
-| followed_user   | Int          | Not Null, (FK:references Users.id) |
+| followed        | Int          | Not Null, (FK:references Users.id) |
 | created_at      | Date         | Not Null                        |
 
 
-## Pins
+## Inks
 | Column Name     | Data Type    | Details                         |
 |-----------------|--------------|---------------------------------|
 | Id              | Int          | Not Null, Primary               |
@@ -37,24 +37,23 @@
 | updated_at      | Date         | Not Null                        |
 
 
-## Boards
+## Canvases
 | Column Name     | Data Type    | Details                         |
 |-----------------|--------------|---------------------------------|
 | Id              | Int          | Not Null, Primary               |
-| owner           | string(2000) | Not Null, (fk:references Users) |
-| board_name      | string(100)  | Not Null                        |
-| subtitle        | string(500)  |                                 |
-| destination_link| string(2000) |                                 |
+| creator         | string(2000) | Not Null, (fk:references Users) |
+| name            | string(100)  | Not Null                        |
 | created_at      | Date         | Not Null                        |
 | updated_at      | Date         | Not Null                        |
 
 
-## PinsOnBoards
+## InksOnCanvases
 | Column Name     | Data Type    | Details                          |
 |-----------------|--------------|----------------------------------|
 | Id              | Int          | Not Null, Primary                |
-| board_id        | Int          | Not Null, (fk:references Boards) |
-| pin_id          | Int          | Not Null, (fk:references Pins)   |
+| canvas_id       | Int          | Not Null, (fk:references Boards) |
+| ink_id          | Int          | Not Null, (fk:references Pins)   |
+| private_canvas  | Boolean      | Not Null                         |
 | created_at      | Date         | Not Null                         |
 | updated_at      | Date         | Not Null                         |
 
