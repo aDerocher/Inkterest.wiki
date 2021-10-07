@@ -75,8 +75,8 @@ Viewing Inks
 # Canvases
 * As a logged in user, I want to be able to create new Canvases
   * When I'm on the /users/:id page:
-      * I can create new Canvases
-          * So that I can compile groups of my favorite tattoos.
+    * I can create new Canvases
+      * So that I can compile groups of my favorite tattoos.
 
 Viewing Canvases
 * As a logged in user, I want to be able to navigate through my or other peoples compilations of Inks.
@@ -104,20 +104,20 @@ Viewing Canvases
 ## Followers
 * As a logged in user, I want to be able to view the users I follow
   * When I'm on the /users/:id page:
-      * I can click the following button
-          * So that I can see a list of all the users I follow
+    * I can click the following button
+      * So that I can see a list of all the users I follow
 
 * As a logged in user, I want to be able to view the users who follow me
   * When I'm on the /users/:id page:
-      * I can click the followers button
-          * So that I can see a list of all the users who are following me
+    * I can click the followers button
+      * So that I can see a list of all the users who are following me
 
 * As a logged in user, I want to be able to follow other users
   * When I'm on the /users/:id page:
-      * I can click the follow button
-          * So that I can more easily see new pins and canvases from that user.
+    * I can click the follow button
+      * So that I can more easily see new pins and canvases from that user.
 
 * As a logged in user, I want to be able to view the users who follow other users
   * When I'm on the /users/:id page of another user:
-      * I can click the followers/following buttons
-          * So that I can see a list of all the users they are following/are followed by
+    * I can click the followers/following buttons
+      * So that I can see a list of all the users they are following/are followed by
