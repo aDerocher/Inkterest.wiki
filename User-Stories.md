@@ -90,12 +90,12 @@ Viewing Canvases
       * So that I can see all the inks that are there...
 
 
-* As a logged in user, I want to be able to edit my Canvases by clicking an Edit button associated with the Canvas anywhere that Canvas appears.
+* As a logged in user, I want to be able to edit my Canvases by clicking an Edit button associated with the Canvas anywhere that Canvas appears
   * When I'm on the /users/:canvas_id, or /users/:id pages:
     * I can click "Edit" to make permanent changes to the canvas I have posted.
       * So that I can fix any attributes of the canvas I don't like
 
-* As a logged in user, I want to be able to delete my Canvases by clicking an Delete button associated with the Canvas anywhere that Canvas appears.
+* As a logged in user, I want to be able to delete my Canvases by clicking an Delete button associated with the Canvas anywhere that Canvas appears
   * When I'm on the /users/:canvas_id, or /users/:id pages:
     * I can click "Delete" to permanently delete a Canvas I have posted.
       * So that when I realize my canvas is bad, I can get rid of it.
@@ -115,7 +115,7 @@ Viewing Canvases
 * As a logged in user, I want to be able to follow other users
   * When I'm on the /users/:id page:
     * I can click the follow button
-      * So that I can more easily see new pins and canvases from that user.
+      * So that I can more easily see new pins and canvases from that user
 
 * As a logged in user, I want to be able to view the users who follow other users
   * When I'm on the /users/:id page of another user:
