@@ -85,9 +85,9 @@ Viewing Canvases
       * So that I can get inspired and discover new groups of tattoo ideas
 
 * As a logged in user, I want to be able to view the inks on a canvas
-  * When I'm on the /users/:canvas_id/
-    * I can view the content of the Canvas (Bonus: and its Likes and Comments).
-      * So that I can see all the inks that are there...
+* When I'm on the /users/:canvas_id/
+* I can view the content of the Canvas (Bonus: and its Likes and Comments).
+* So that I can see all the inks that are there...
 
 
 * As a logged in user, I want to be able to edit my Canvases by clicking an Edit button associated with the Canvas anywhere that Canvas appears
