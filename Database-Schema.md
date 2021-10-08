@@ -41,7 +41,7 @@
 | Column Name     | Data Type    | Details                         |
 |-----------------|--------------|---------------------------------|
 | Id              | Int          | Not Null, Primary               |
-| creator         | string(2000) | Not Null, (fk:references Users) |
+| creator         | Int          | Not Null, (fk:references Users) |
 | name            | string(100)  | Not Null                        |
 | created_at      | Date         | Not Null                        |
 | updated_at      | Date         | Not Null                        |
@@ -51,8 +51,8 @@
 | Column Name     | Data Type    | Details                          |
 |-----------------|--------------|----------------------------------|
 | Id              | Int          | Not Null, Primary                |
-| canvas_id       | Int          | Not Null, (fk:references Boards) |
-| ink_id          | Int          | Not Null, (fk:references Pins)   |
+| canvas_id       | Int          | Not Null, (fk:references Canvas) |
+| ink_id          | Int          | Not Null, (fk:references Inks)   |
 | private_canvas  | Boolean      | Not Null                         |
 | created_at      | Date         | Not Null                         |
 | updated_at      | Date         | Not Null                         |
