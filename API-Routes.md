@@ -1,13 +1,19 @@
 # API Documentation
 
 ## `/` (Home page)
-* POST /login
-* POST /signup
+* Login to an existing account:
+  * POST /login
+* Create a new user account:
+  * POST /signup
 
-## `/users` 
-* GET /users/
-* POST /users/:id/follow
-* DELETE /users/:id/follow
+## `/users`
+* View one user:
+  * GET /users/:id
+    * Will also get the users followers, who the user follows, and all the users inks and canvases
+* Follow a user:
+  * POST /users/:id/follow
+* Unfollow a user:
+  * DELETE /users/:id/follow
 
 ## `/canvases`
 * To view all the users canvases:
