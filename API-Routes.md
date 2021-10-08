@@ -1,26 +1,30 @@
 # API Documentation
 
 ## `/` (Home page)
-* /login
-* /signup
+* POST /login
+* POST /signup
 
 ## `/users` 
-* /users/:id
+* GET /users/
+* POST /users/:id/follow
+* DELETE /users/:id/follow
 
 ## `/canvases`
 * To view all the users canvases:
-  * /users/:id
+  * GET /users/:id
 * To create a new canvas:
-  * /users/:id/new-canvas
+  * POST /users/:id/new-canvas
 * To view 1 canvas of a user:
-  * /users/:id/canvases/:id
+  * GET /users/:id/canvases/:id
+* To add 1 Ink to a new or existing canvas:
+  * POST /canvases/:id
 
 ## `/inks`
 * To view 1 specific Ink:
-  * /inks/:id
+  * GET /inks/:id
 * To edit an existing ink:
-  * /inks/:id
+  * PATCH /inks/:id
 * To delete an ink:
-  * /inks/:id
+  * DELETE /inks/:id
 * To create a new ink:
-  * /users/:id/new-ink
+  * POST /users/:id/new-ink
