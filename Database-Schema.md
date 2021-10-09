@@ -1,3 +1,5 @@
+![](https://github.com/aDerocher/Inkterest/blob/main/github-wiki/inkterest.png)
+
 ## Users
 | Column Name     | Data Type    | Details           |
 |-----------------|--------------|-------------------|
