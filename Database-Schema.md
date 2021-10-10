@@ -75,7 +75,6 @@
 | traditional_jap |
 | traditional_amer |
 | tribal |
-| dotwork |
-| lineword |
+| linework |
 | watercolor |
 | illustrative |
