@@ -45,6 +45,7 @@
 | Id              | Int          | Not Null, Primary               |
 | creator         | Int          | Not Null, (fk:references Users) |
 | name            | string(100)  | Not Null                        |
+| private_canvas  | Boolean      | Not Null                        |
 | created_at      | Date         | Not Null                        |
 | updated_at      | Date         | Not Null                        |
 
@@ -55,7 +56,6 @@
 | Id              | Int          | Not Null, Primary                |
 | canvas_id       | Int          | Not Null, (fk:references Canvas) |
 | ink_id          | Int          | Not Null, (fk:references Inks)   |
-| private_canvas  | Boolean      | Not Null                         |
 | created_at      | Date         | Not Null                         |
 | updated_at      | Date         | Not Null                         |
 
