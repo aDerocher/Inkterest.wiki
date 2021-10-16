@@ -1,3 +1,17 @@
+## For conditionally rendering an image
+Our canvases (boards) that are displayed on the users homescreen may or may not have inks (images/pins) on them. If they are "blank"(don't have inks), I still wanted them to have some nice image on the tile. 
+I made two conditional statements to render image elements. The first would see if the canvas in question had any inks, and if so it would place an element that used the first ink as the image to display.
+The second worked in the opposite way. If the canvas in question had no inks, then an image element is rendered that uses a default image.
+I thought this solution came out really well since its very short, requires little calculation, and is very readable.
+```
+{ canvas.inks[0] &&
+   <img src={canvas.inks[0].image} />}
+{ !canvas.inks[0] &&
+   <img src={defaultCanvasCover} />}
+```
+
+---
+
 ## For handling errors on a form:
 
 We used to do set a state that would keep track of if there were errors. If that array had length then the submit button was disabled:
