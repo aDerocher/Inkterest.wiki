@@ -41,6 +41,3 @@
 
 ## c. Likes
 * Logged in users can like and unlike a canvas and/or ink. 
-
-## d. Delete Account
-* give user a confirmation message, with an 'I understand' checkbox when they try to delete their account.
